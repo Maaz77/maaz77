@@ -1,5 +1,5 @@
 # 💫 About Me:
-I am currently working on my MLOps skills, Agentic AI frameworks, and GenAI skills.
+I am interested in developing workflow automation via ai agents, scale the solutions toward production-ready tools. Furthermore, I am keen on ai science fundamentals such as model quantization and computer vision as well as software engineering.
 
 
 ## 🌐 Socials:
